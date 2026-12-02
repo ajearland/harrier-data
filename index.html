@@ -875,7 +875,7 @@
             '',
             'Please reply to this email with next steps. Thanks!'
           ].filter(Boolean);
-          window.location.href = 'mailto:hello@harrierdata.example?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+          window.location.href = 'mailto:hello@harrierdata.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
           showToast('Opening your email app — hit send there and we\u2019ll reply by email.');
         });
       })();
