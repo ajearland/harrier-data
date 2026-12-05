@@ -1,0 +1,26 @@
+# Harrier Data
+
+> Harrier Data turns City of Austin public building permit records into clean, callable lead lists for roofers and remodelers. Weekly lists with owner name, property address, permit type, work description, and contractor phone. Public records only — no private data, ever.
+
+## About
+
+- Harrier Data is a public-data business based in Las Vegas, NV, serving Austin, TX.
+- Product: New Job Leads — Austin Permit Leads. Weekly list of roofing and remodel permits issued in Austin in the last 7 days.
+- Source: City of Austin open data, dataset 3syk-w9eu (Issued Construction Permits). Public records only.
+- Latest list (Dec 3, 2026): 524 residential permits issued in the last 7 days, 486 with a contractor phone (92.7%). Filtered test list: 59 roofing + remodel leads, all 59 with a contractor phone, roofing 16 / remodel 43, 16 brand-new since Dec 2.
+- Note: the phone on a permit is the contractor's phone, not the homeowner's. The permit gives owner name and property address.
+
+## Pricing
+
+- $99 one-time for the current weekly list.
+- $19/month for a fresh list every week.
+- Digital lists are non-refundable once delivered; corrupted or missing files are re-sent or fixed via hello@harrierdata.com.
+
+## Contact
+
+- Email: hello@harrierdata.com
+- Website: https://harrierdata.com
+
+## Pages
+
+- Home / Permit Hub: https://harrierdata.com/
