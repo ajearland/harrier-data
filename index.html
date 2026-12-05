@@ -500,7 +500,7 @@
               <span class="price">$49<span style="font-size:16px;font-weight:500"> /mo</span></span>
               <p id="sideText">A fresh list every Monday morning as a CSV plus a styled spreadsheet, emailed to you. Pay securely with Stripe — no account needed. Cancel anytime.</p>
               <a class="btn btn-primary" href="https://buy.stripe.com/fZudR1cvp7qIefreM683C03" target="_blank" rel="noopener" id="sideCta">Subscribe — $49/mo</a>
-              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email</span>
+              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with roofing only, remodel only, or both</span>
             </aside>
           </div>
         </div>
@@ -629,7 +629,7 @@
                 <li>Cancel anytime — no contract</li>
               </ul>
               <a class="btn btn-primary" href="https://buy.stripe.com/fZudR1cvp7qIefreM683C03" target="_blank" rel="noopener">Subscribe — $49/mo</a>
-              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email</span>
+              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with roofing only, remodel only, or both</span>
             </article>
             <article class="plan">
               <span class="plan-name">Weekly list · annual</span>
@@ -824,9 +824,9 @@
 
         /* ---- List builder ---- */
         var lists = {
-          both:    { count: 59, withPhone: 59, desc: 'Every roofing and remodel/addition permit from the last 7 days, de-duplicated — the full test list.', side: 'The complete list as a CSV, emailed to you after checkout. Pay securely with Stripe — no account needed.', plan: 'Weekly list — $49/mo subscription' },
-          roofing: { count: 16, withPhone: 16, desc: 'Roof and re-roof permits only — a tight list for roofing crews.', side: 'Roofing-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — $49/mo subscription' },
-          remodel: { count: 43, withPhone: 43, desc: 'Remodel and addition permits only — kitchens, baths, conversions, and added square footage.', side: 'Remodel-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — $49/mo subscription' }
+          both:    { count: 59, withPhone: 59, desc: 'Every roofing and remodel/addition permit from the last 7 days, de-duplicated — the full test list.', side: 'The complete list as a CSV, emailed to you after checkout. Pay securely with Stripe — no account needed.', plan: 'Weekly list — Roofing + Remodel — $49/mo subscription' },
+          roofing: { count: 16, withPhone: 16, desc: 'Roof and re-roof permits only — a tight list for roofing crews.', side: 'Roofing-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — Roofing only — $49/mo subscription' },
+          remodel: { count: 43, withPhone: 43, desc: 'Remodel and addition permits only — kitchens, baths, conversions, and added square footage.', side: 'Remodel-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — Remodel only — $49/mo subscription' }
         };
         var buttons = document.querySelectorAll('[data-trade]');
         var countEl = document.getElementById('leadCount');
