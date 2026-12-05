@@ -4,31 +4,31 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Harrier Data turns City of Austin public permit records into clean, callable lead lists for roofers and remodelers via New Job Leads. Public records only — no private data, ever." />
+    <meta name="description" content="Harrier Data turns City of Austin public permit records into clean, callable GC job-site lists for subcontractors and job-site vendors via New Job Leads. Public records only — no private data, ever." />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "Harrier Data",
       "url": "https://harrierdata.com",
-      "description": "Harrier Data turns City of Austin public building permit records into clean, callable lead lists for roofers and remodelers. Weekly lists with owner name, property address, permit type, work description, and contractor phone. Public records only.",
+      "description": "Harrier Data turns City of Austin public building permit records into clean, callable GC job-site lists for subcontractors and job-site vendors. Weekly lists with job site address, project scope, GC name, and GC phone. Public records only.",
       "email": "dispatch@harrierdata.com",
       "areaServed": "Austin, TX",
-      "knowsAbout": ["Austin building permits", "roofing leads", "remodel leads", "public records"],
+      "knowsAbout": ["Austin building permits", "GC job site leads", "new construction leads", "remodel leads", "public records"],
       "offers": [
         {
           "@type": "Offer",
           "name": "Austin Permit Leads — Weekly Subscription",
           "price": "49",
           "priceCurrency": "USD",
-          "description": "Fresh Austin roofing and remodel permit list every Monday morning. Full weekly list with owner name, property address, permit type, work description, and contractor phone."
+          "description": "Fresh Austin GC job-site list every Monday morning. Full weekly list with job site address, project scope, GC name, and GC phone."
         },
         {
           "@type": "Offer",
           "name": "Austin Permit Leads — Annual Subscription",
           "price": "490",
           "priceCurrency": "USD",
-          "description": "Fresh Austin roofing and remodel permit list every Monday morning for 12 months. $490/year — 2 months free, save $98 vs monthly."
+          "description": "Fresh Austin GC job-site list every Monday morning for 12 months. $490/year — 2 months free, save $98 vs monthly."
         }
       ]
     }
@@ -271,6 +271,7 @@
       .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
       .tag-roof { background: var(--rust-soft); color: var(--rust-strong); }
       .tag-remodel { background: var(--sage-soft); color: var(--sage); }
+      .tag-new { background: var(--gold-soft); color: var(--gold); }
       .phone-yes { color: var(--sage); font-weight: 600; white-space: nowrap; }
       .redacted { color: var(--ink-3); font-family: "IBM Plex Mono", monospace; font-size: 13px; }
       @media (max-width: 680px) {
@@ -448,7 +449,7 @@
           <div>
             <span class="source-line"><span class="dot" aria-hidden="true"></span>Source: City of Austin Open Data · dataset 3syk-w9eu · updated daily</span>
             <h1>Austin jobs, <em>before</em> they hit your competitor&rsquo;s inbox.</h1>
-            <p class="lede">A feed, not an agency. Every Monday at 6am, fresh Austin roofing and remodel permits land in your inbox as two clean files — a plain CSV for your CRM and a styled spreadsheet for reading — property address, job description, and the contractor phone number the city itself published. No sales call. No dashboard to learn. Just the list, every week, cancel anytime.</p>
+            <p class="lede">A feed, not an agency. Every Monday at 6am, 94 newly permitted Austin job sites land in your inbox as two clean files — a plain CSV for your CRM and a styled spreadsheet for reading — job site address, project scope, and the GC&rsquo;s name and direct phone, published by the city itself. No sales call. No dashboard to learn. Just the list, every week, cancel anytime.</p>
             <p class="mono" style="font-size:13px;color:var(--ink-3);margin:-10px 0 20px;line-height:1.6">New Job Leads · Austin, TX · Fresh every Monday, 6am</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#pricing">Get the weekly list — $49/mo</a>
@@ -462,12 +463,12 @@
           </figure>
         </div>
 
-        <div class="stats" role="group" aria-label="Latest verified pull, 7 days to December 2, 2026">
-          <div class="stat"><b>524</b><span>residential permits issued in Austin in the 7 days to Dec 3, 2026</span></div>
-          <div class="stat"><b>92.5%</b><span>carried a contractor phone number published by the city (344 of 372)</span></div>
-          <div class="stat"><b>43</b><span>roofing + remodel leads in the current test list — all 43 with a phone</span></div>
-          <div class="stat"><b>199</b><span>permits issued on Dec 1 alone — a single-day catch-up in the same pull</span></div>
-          <p class="stats-foot">Measured from a fresh pull of the City of Austin open-data API, 7 days to Dec 3, 2026. City feed lag is same-day: a permit issued today appears in the data today. This Dec 3 list replaces the Dec 2 list (43 leads), which is now stale — all 43 of its leads are still in today&rsquo;s window, plus 16 brand-new leads.</p>
+        <div class="stats" role="group" aria-label="Latest verified pull, Nov 29 to Dec 5, 2026">
+          <div class="stat"><b id="statTotal">820</b><span>residential permits issued in Austin in the 7 days Nov 29 – Dec 5, 2026</span></div>
+          <div class="stat"><b id="statBP">212</b><span>Building Permits in the same pull — <span id="statBPPct">99.1%</span> with a usable phone</span></div>
+          <div class="stat"><b id="statSites">94</b><span>newly permitted GC job sites — <span id="statNew">72</span> new homes + <span id="statRemodel">22</span> remodel / addition, <span id="statSitesPct">100%</span> with the GC&rsquo;s phone</span></div>
+          <div class="stat"><b id="statGCs">38</b><span>distinct GCs across <span id="statAddresses">93</span> job-site addresses</span></div>
+          <p class="stats-foot">Measured from a fresh pull of the City of Austin open-data API, Nov 29 – Dec 5, 2026. City feed lag is same-day: a permit issued today appears in the data today. Lists are rebuilt weekly from the newest permits.</p>
         </div>
       </div>
 
@@ -476,31 +477,31 @@
         <div class="wrap">
           <div class="sec-head">
             <h2 id="builder-h">Build your list</h2>
-            <p>Pick the work you actually want. Counts below are from the current real list — the same 59 leads we&rsquo;re offering this week, from the Dec 3 pull.</p>
+            <p>Pick the job sites you actually want. Counts below are from the current real list — <span id="builderTotal">94</span> newly permitted GC job sites, from the Nov 29 – Dec 5 pull.</p>
           </div>
           <div class="builder">
             <div>
               <div class="seg" role="group" aria-label="Choose trade">
-                <button type="button" data-trade="both" aria-pressed="true">Roofing + Remodel</button>
-                <button type="button" data-trade="roofing" aria-pressed="false">Roofing only</button>
-                <button type="button" data-trade="remodel" aria-pressed="false">Remodel only</button>
+                <button type="button" data-trade="all" aria-pressed="true">All job sites</button>
+                <button type="button" data-trade="new" aria-pressed="false">New homes only</button>
+                <button type="button" data-trade="remodel" aria-pressed="false">Remodel &amp; addition only</button>
               </div>
-              <div class="builder-count"><b id="leadCount">43</b><span>leads in this list</span></div>
-              <p class="builder-sub" id="leadDesc">Every roofing and remodel/addition permit from the last 7 days, de-duplicated — the full test list.</p>
+              <div class="builder-count"><b id="leadCount">94</b><span>job sites in this list</span></div>
+              <p class="builder-sub" id="leadDesc">Every newly permitted GC job site from the last 7 days — new homes and remodel / addition, de-duplicated.</p>
               <div class="meter" aria-hidden="true"><i id="phoneMeter" style="width:100%"></i></div>
-              <p class="meter-label" id="phoneLabel">59 of 59 leads (100%) include the contractor phone number published on the permit</p>
+              <p class="meter-label" id="phoneLabel">94 of 94 job sites (100%) include the GC&rsquo;s phone number published on the permit</p>
               <div class="breakdown">
-                <div><b>15</b><span>roof / re-roof permits</span></div>
-                <div><b>28</b><span>remodel / addition permits</span></div>
+                <div><b id="bdNew">72</b><span>new homes</span></div>
+                <div><b id="bdRemodel">22</b><span>remodel / addition</span></div>
                 <div><b>0</b><span>counted in both</span></div>
               </div>
             </div>
             <aside class="builder-side" aria-label="Price for selected list">
               <span class="per" id="sideLabel">Weekly list · subscription</span>
               <span class="price">$49<span style="font-size:16px;font-weight:500"> /mo</span></span>
-              <p id="sideText">A fresh list every Monday morning as a CSV plus a styled spreadsheet, emailed to you. Pay securely with Stripe — no account needed. Cancel anytime.</p>
+              <p id="sideText">The complete list as a CSV plus a styled spreadsheet, emailed to you after checkout. Pay securely with Stripe — no account needed. Cancel anytime.</p>
               <a class="btn btn-primary" href="https://buy.stripe.com/fZudR1cvp7qIefreM683C03" target="_blank" rel="noopener" id="sideCta">Subscribe — $49/mo</a>
-              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with roofing only, remodel only, or both</span>
+              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with all job sites, new homes only, or remodel &amp; addition only</span>
             </aside>
           </div>
         </div>
@@ -522,56 +523,56 @@
                     <th scope="col">Type</th>
                     <th scope="col">Property address</th>
                     <th scope="col">Work on the permit</th>
-                    <th scope="col">Job value</th>
-                    <th scope="col">Contractor phone</th>
+                    <th scope="col">GC</th>
+                    <th scope="col">GC phone</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td data-label="Issued" class="mono">Nov 30</td>
-                    <td data-label="Type"><span class="tag tag-roof">Roofing</span></td>
-                    <td data-label="Property address"><span class="redacted">••••</span> E 51st St, 78723</td>
-                    <td data-label="Work on the permit">Re-roof, tear-off &amp; replace shingles</td>
-                    <td data-label="Job value" class="mono">On file</td>
-                    <td data-label="Contractor phone" class="phone-yes">✓ On permit</td>
+                    <td data-label="Issued" class="mono">Dec 4</td>
+                    <td data-label="Type"><span class="tag tag-new">New home</span></td>
+                    <td data-label="Property address"><span class="redacted">••••</span> Rutgers Ave, 78757</td>
+                    <td data-label="Work on the permit">New 2-story single-family home</td>
+                    <td data-label="GC" class="mono">Paradisa Homes LLC</td>
+                    <td data-label="GC phone" class="mono">512-910-••••</td>
                   </tr>
                   <tr>
-                    <td data-label="Issued" class="mono">Nov 29</td>
+                    <td data-label="Issued" class="mono">Dec 4</td>
+                    <td data-label="Type"><span class="tag tag-new">New home</span></td>
+                    <td data-label="Property address"><span class="redacted">••••</span> S 2nd St, 78745</td>
+                    <td data-label="Work on the permit">New 1-story single-family home</td>
+                    <td data-label="GC" class="mono">Rivendale Homes Texas LLC</td>
+                    <td data-label="GC phone" class="mono">512-900-••••</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Issued" class="mono">Dec 4</td>
                     <td data-label="Type"><span class="tag tag-remodel">Remodel</span></td>
-                    <td data-label="Property address"><span class="redacted">••••</span> Bull Creek Rd, 78731</td>
-                    <td data-label="Work on the permit">Interior remodel + addition</td>
-                    <td data-label="Job value" class="mono">On file</td>
-                    <td data-label="Contractor phone" class="phone-yes">✓ On permit</td>
+                    <td data-label="Property address"><span class="redacted">••••</span> Mesa Dr, 78731</td>
+                    <td data-label="Work on the permit">Interior remodel — kitchen, mud room, breakfast room</td>
+                    <td data-label="GC" class="mono">Q Construction Solutions</td>
+                    <td data-label="GC phone" class="mono">844-778-••••</td>
                   </tr>
                   <tr>
-                    <td data-label="Issued" class="mono">Nov 28</td>
-                    <td data-label="Type"><span class="tag tag-roof">Roofing</span></td>
-                    <td data-label="Property address"><span class="redacted">••••</span> Springdale Rd, 78721</td>
-                    <td data-label="Work on the permit">Roof repair / re-roof</td>
-                    <td data-label="Job value" class="mono">On file</td>
-                    <td data-label="Contractor phone" class="phone-yes">✓ On permit</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Issued" class="mono">Nov 27</td>
+                    <td data-label="Issued" class="mono">Dec 3</td>
                     <td data-label="Type"><span class="tag tag-remodel">Remodel</span></td>
-                    <td data-label="Property address"><span class="redacted">••••</span> S Congress Ave, 78704</td>
-                    <td data-label="Work on the permit">Kitchen &amp; bath remodel</td>
-                    <td data-label="Job value" class="mono">On file</td>
-                    <td data-label="Contractor phone" class="phone-yes">✓ On permit</td>
+                    <td data-label="Property address"><span class="redacted">••••</span> Fred Morse Dr, 78723</td>
+                    <td data-label="Work on the permit">Garage conversion + interior remodel, 3rd full bath</td>
+                    <td data-label="GC" class="mono">WBuilders LLC</td>
+                    <td data-label="GC phone" class="mono">316-618-••••</td>
                   </tr>
                   <tr>
-                    <td data-label="Issued" class="mono">Nov 26</td>
+                    <td data-label="Issued" class="mono">Dec 1</td>
                     <td data-label="Type"><span class="tag tag-remodel">Remodel</span></td>
-                    <td data-label="Property address"><span class="redacted">••••</span> Duval St, 78751</td>
-                    <td data-label="Work on the permit">Garage conversion / addition</td>
-                    <td data-label="Job value" class="mono">On file</td>
-                    <td data-label="Contractor phone" class="phone-yes">✓ On permit</td>
+                    <td data-label="Property address"><span class="redacted">••••</span> Stahl Cv, 78731</td>
+                    <td data-label="Work on the permit">Interior remodel — kitchen, 2 baths, flooring</td>
+                    <td data-label="GC" class="mono">Kellett Norris Custom Contracting LLC</td>
+                    <td data-label="GC phone" class="mono">512-777-••••</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <div class="sample-foot">
-              <p>5 of 43 rows shown, format-identical to the paid file. Full street addresses and phone numbers are in the CSV you buy — they come straight from the city&rsquo;s public record.</p>
+              <p>5 of 94 rows shown, format-identical to the paid file. Street numbers and phone digits are masked here; download the sample CSV below for the same 5 rows, completely unmasked — straight from the city&rsquo;s public record.</p>
               <button class="btn btn-ghost" type="button" id="downloadSample">Download sample CSV</button>
             </div>
           </div>
@@ -593,8 +594,8 @@
                 <li><span class="k">Property address</span><span class="v">street + ZIP</span></li>
                 <li><span class="k">Work description</span><span class="v">as filed</span></li>
                 <li><span class="k">Job valuation</span><span class="v">where filed</span></li>
-                <li><span class="k">Contractor name</span><span class="v">as filed</span></li>
-                <li><span class="k">Contractor phone</span><span class="v">where published</span></li>
+                <li><span class="k">GC name</span><span class="v">as filed</span></li>
+                <li><span class="k">GC phone</span><span class="v">on 100% of this week&rsquo;s job sites</span></li>
                 <li><span class="k">Owner name</span><span class="v">as filed</span></li>
               </ul>
             </div>
@@ -602,7 +603,7 @@
               <h3>How it works</h3>
               <ol class="steps">
                 <li><span class="n">1</span><div><b>We pull the city&rsquo;s feed daily</b><p>Straight from the City of Austin open-data API — the same public dataset anyone can inspect. Permits appear the day they&rsquo;re issued.</p></div></li>
-                <li><span class="n">2</span><div><b>We filter and clean it</b><p>Residential only, roofing and remodel/addition work, duplicates removed, fields standardized into one tidy spreadsheet.</p></div></li>
+                <li><span class="n">2</span><div><b>We filter and clean it</b><p>Building Permits only — new homes and remodel / addition job sites, duplicates removed, fields standardized into one tidy spreadsheet.</p></div></li>
                 <li><span class="n">3</span><div><b>You get the list, not a login</b><p>Every Monday the list lands in your email as two files you own — a plain CSV for your CRM, and a styled spreadsheet for reading and working the list. Open either in Excel, Google Sheets, or your CRM. Work it by call, door-knock, or mail.</p></div></li>
               </ol>
             </div>
@@ -621,15 +622,15 @@
             <article class="plan featured">
               <span class="plan-name">Weekly list · monthly</span>
               <p class="amount">$49 <small>/ month</small></p>
-              <p class="blurb">A fresh Austin roofing + remodel list every Monday morning — the full weekly list, contractor phone included.</p>
+              <p class="blurb">A fresh list of newly permitted Austin GC job sites every Monday morning — new homes and remodel / addition, GC phone included.</p>
               <ul>
-                <li>Fresh list every Monday, ~59 leads a week, all with a contractor phone</li>
+                <li>Fresh list every Monday, 94 job sites a week, every one with the GC&rsquo;s phone</li>
                 <li>Full addresses, permit numbers, job descriptions</li>
                 <li>CSV + styled spreadsheet delivered by email</li>
                 <li>Cancel anytime — no contract</li>
               </ul>
               <a class="btn btn-primary" href="https://buy.stripe.com/fZudR1cvp7qIefreM683C03" target="_blank" rel="noopener">Subscribe — $49/mo</a>
-              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with roofing only, remodel only, or both</span>
+              <span class="fine">Secure checkout via Stripe · CSV + styled spreadsheet delivered by email · Pick your cut after checkout — reply to your first list email with all job sites, new homes only, or remodel &amp; addition only</span>
             </article>
             <article class="plan">
               <span class="plan-name">Weekly list · annual</span>
@@ -637,7 +638,7 @@
               <p class="blurb">The same fresh weekly list, paid once a year — 12 months for the price of 10.</p>
               <ul>
                 <li>A new Austin list every week, by email, for 12 months</li>
-                <li>Roofing, remodel, or both — your pick</li>
+                <li>New homes, remodel &amp; addition, or both — your pick</li>
                 <li>Renews yearly — cancel anytime by email</li>
                 <li>Price locked while you stay subscribed</li>
               </ul>
@@ -662,7 +663,7 @@
               </div>
               <div>
                 <h3>Honest about phone numbers</h3>
-                <p>The phone on a permit is the <strong>contractor&rsquo;s</strong>, published by the city — that&rsquo;s who&rsquo;s on 92.7% of records in the Dec 3 pull. Homeowner phone numbers are <em>not</em> public record, so we don&rsquo;t sell them and we won&rsquo;t pretend otherwise.</p>
+                <p>The phone on a permit is the <strong>GC&rsquo;s</strong>, published by the city — on 100% of this week&rsquo;s 94 job sites (212 Building Permits in the same pull, 99.1% with a phone). Homeowner phone numbers are <em>not</em> public record, so we don&rsquo;t sell them and we won&rsquo;t pretend otherwise.</p>
               </div>
               <div>
                 <h3>No funny business</h3>
@@ -679,13 +680,13 @@
           <div class="sec-head">
             <h2 id="road-h">Permits are dataset #1 — not the whole company</h2>
             <p>Harrier Data is built to refine any public record into something a small business can act on. Permits are where we start; the hub grows dataset by dataset, and subscribers hear about each one first.</p>
-            <p class="mono" style="font-size:13.5px;color:var(--ink-2);margin-top:14px;line-height:1.7">One planned domain, three doors — harrierdata.com is planned, not bought yet and not live:<br />· <strong>newjobleads.harrierdata.com</strong> — New Job Leads, the roofer-facing product (this page)<br />· <strong>permits.harrierdata.com</strong> — Austin permits, Dataset #1<br />· <strong>api.harrierdata.com</strong> — the future Harrier Data API</p>
+            <p class="mono" style="font-size:13.5px;color:var(--ink-2);margin-top:14px;line-height:1.7">One domain, three doors — harrierdata.com is live now:<br />· <strong>newjobleads.harrierdata.com</strong> — New Job Leads, the GC job-site feed (this page)<br />· <strong>permits.harrierdata.com</strong> — Austin permits, Dataset #1<br />· <strong>api.harrierdata.com</strong> — the future Harrier Data API</p>
           </div>
           <div class="road">
             <div class="road-item">
               <span class="status status-live">● Live now</span>
               <h3>Building permits</h3>
-              <p>Austin, TX — residential roofing &amp; remodel, pulled daily from the city feed.</p>
+              <p>Austin, TX — newly permitted GC job sites, pulled daily from the city feed.</p>
             </div>
           </div>
         </div>
@@ -708,15 +709,15 @@
             </details>
             <details>
               <summary>Whose phone number is on the list?</summary>
-              <p>The contractor&rsquo;s, as published on the permit — present on 486 of 524 residential permits in our Dec 3 pull (92.7%). Homeowner phone numbers are not part of the public record, so they&rsquo;re not in the list. The permit does include the owner&rsquo;s name and the property address, which is what most crews work from.</p>
+              <p>The GC&rsquo;s, as published on the permit — on 100% of this week&rsquo;s 94 job sites (94 of 94). Across all 212 Building Permits in the same pull, 99.1% carry a usable phone. Homeowner phone numbers are not part of the public record, so they&rsquo;re not in the list. The permit does include the owner&rsquo;s name and the property address, which is what subs and vendors work from.</p>
             </details>
             <details>
               <summary>How fresh is the test list?</summary>
-              <p>It covers permits issued in the 7 days to Dec 3, 2026 — this Dec 3 list replaces the Dec 2 list, which is now stale: all 43 of its leads are still in today&rsquo;s window, plus 16 brand-new leads. Subscription lists are rebuilt weekly from the newest permits.</p>
+              <p>It covers permits issued Nov 29 – Dec 5, 2026 — 94 newly permitted job sites, 72 new homes and 22 remodel / addition. Subscription lists are rebuilt weekly from the newest permits.</p>
             </details>
             <details>
               <summary>Are these leads exclusive?</summary>
-              <p>No — these records come from public City of Austin filings, so exclusivity isn&rsquo;t possible. Instead, we compete on speed and curation: you get a clean list every Monday morning, pulled from permits issued in the last 7 days, with contractor phone numbers already included — 59 roofing and remodel leads on the Dec 3 list, 16 of them brand-new that week, 92.7% with a phone.</p>
+              <p>No — these records come from public City of Austin filings, so exclusivity isn&rsquo;t possible. Instead, we compete on speed and curation: you get a clean list every Monday morning, pulled from permits issued in the last 7 days, with contractor phone numbers already included — 94 newly permitted job sites on the Dec 5 list — 72 new homes and 22 remodel / addition — every one with the GC&rsquo;s phone.</p>
             </details>
             <details>
               <summary>How do I pay, and how do I get the file?</summary>
@@ -758,7 +759,9 @@
               <div>
                 <label for="fPlan">What do you want?</label>
                 <select id="fPlan" name="plan">
-                  <option value="Weekly list — $49/mo subscription">Weekly list — $49/mo subscription</option>
+                  <option value="Weekly list — All job sites — $49/mo subscription">Weekly list — All job sites — $49/mo subscription</option>
+                  <option value="Weekly list — New homes only — $49/mo subscription">Weekly list — New homes only — $49/mo subscription</option>
+                  <option value="Weekly list — Remodel &amp; addition only — $49/mo subscription">Weekly list — Remodel &amp; addition only — $49/mo subscription</option>
                   <option value="Weekly list — $490/yr subscription">Weekly list — $490/yr subscription</option>
                   <option value="Just the free sample first">Just the free sample first</option>
                 </select>
@@ -780,7 +783,7 @@
               <li><a href="#sample">Sample list</a></li>
               <li><a href="#pricing">Pricing</a></li>
               <li><a href="#faq">FAQ</a></li>
-              <li><span class="mono" style="font-size:13px;color:var(--ink-3)">harrierdata.com — planned domain, not live yet</span></li>
+              <li><span class="mono" style="font-size:13px;color:var(--ink-3)">harrierdata.com — live now</span></li>
               <li><span class="mono" style="font-size:13px;color:var(--ink-3)">newjobleads.harrierdata.com · New Job Leads</span></li>
               <li><span class="mono" style="font-size:13px;color:var(--ink-3)">permits.harrierdata.com · Dataset #1</span></li>
               <li><span class="mono" style="font-size:13px;color:var(--ink-3)">api.harrierdata.com · future API</span></li>
@@ -813,6 +816,42 @@
 
     <script>
       (function () {
+        /* ---- HARRIER — single source of truth for weekly stats ----
+           Every number on this page comes from this object, verified from
+           the live City of Austin Socrata pull (dataset 3syk-w9eu).
+           Pull window: Nov 29 – Dec 5, 2026. Update this object — and only
+           this object — when a new weekly pull lands, and the whole page
+           follows. Do NOT hard-code weekly counts anywhere else. */
+        var HARRIER = {
+          pullStart: '2026-11-29',
+          pullEnd: '2026-12-05',
+          pullLabel: 'Nov 29 – Dec 5, 2026',
+          totalResidential: 820,
+          buildingPermits: 212,
+          buildingPhonePct: 99.1,
+          jobSites: 94,
+          newHomes: 72,
+          remodelAdd: 22,
+          jobSitePhonePct: 100,
+          distinctAddresses: 93,
+          distinctGCs: 38
+        };
+        function renderStats() {
+          function set(id, val) { var el = document.getElementById(id); if (el) el.textContent = val; }
+          set('statTotal', HARRIER.totalResidential);
+          set('statBP', HARRIER.buildingPermits);
+          set('statBPPct', HARRIER.buildingPhonePct + '%');
+          set('statSites', HARRIER.jobSites);
+          set('statNew', HARRIER.newHomes);
+          set('statRemodel', HARRIER.remodelAdd);
+          set('statSitesPct', HARRIER.jobSitePhonePct + '%');
+          set('statGCs', HARRIER.distinctGCs);
+          set('statAddresses', HARRIER.distinctAddresses);
+          set('builderTotal', HARRIER.jobSites);
+          set('bdNew', HARRIER.newHomes);
+          set('bdRemodel', HARRIER.remodelAdd);
+        }
+        renderStats();
         var toast = document.getElementById('toast');
         var toastTimer = null;
         function showToast(msg) {
@@ -824,9 +863,9 @@
 
         /* ---- List builder ---- */
         var lists = {
-          both:    { count: 59, withPhone: 59, desc: 'Every roofing and remodel/addition permit from the last 7 days, de-duplicated — the full test list.', side: 'The complete list as a CSV, emailed to you after checkout. Pay securely with Stripe — no account needed.', plan: 'Weekly list — Roofing + Remodel — $49/mo subscription' },
-          roofing: { count: 16, withPhone: 16, desc: 'Roof and re-roof permits only — a tight list for roofing crews.', side: 'Roofing-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — Roofing only — $49/mo subscription' },
-          remodel: { count: 43, withPhone: 43, desc: 'Remodel and addition permits only — kitchens, baths, conversions, and added square footage.', side: 'Remodel-only cut of this week\u2019s list, as a CSV. Included in the weekly subscription.', plan: 'Weekly list — Remodel only — $49/mo subscription' }
+          all:     { count: HARRIER.jobSites, withPhone: HARRIER.jobSites, desc: 'Every newly permitted GC job site from the last 7 days — new homes and remodel / addition, de-duplicated.', side: 'The complete list as a CSV plus a styled spreadsheet, emailed to you after checkout. Pay securely with Stripe — no account needed. Cancel anytime.', plan: 'Weekly list — All job sites — $49/mo subscription' },
+          new:     { count: HARRIER.newHomes, withPhone: HARRIER.newHomes, desc: 'New single-family and two-family homes only — a tight list for subs and vendors who work new construction.', side: 'New-homes cut of this week\u2019s list, as a CSV plus a styled spreadsheet. Included in the weekly subscription.', plan: 'Weekly list — New homes only — $49/mo subscription' },
+          remodel: { count: HARRIER.remodelAdd, withPhone: HARRIER.remodelAdd, desc: 'Remodel and addition permits only — kitchens, baths, conversions, and added square footage.', side: 'Remodel & addition cut of this week\u2019s list, as a CSV plus a styled spreadsheet. Included in the weekly subscription.', plan: 'Weekly list — Remodel & addition only — $49/mo subscription' }
         };
         var buttons = document.querySelectorAll('[data-trade]');
         var countEl = document.getElementById('leadCount');
@@ -852,13 +891,15 @@
 
         /* ---- Sample CSV download ---- */
         document.getElementById('downloadSample').addEventListener('click', function () {
+          /* The 5 approved sample rows (Dec 5 pull) — completely unmasked here,
+             unlike the masked preview table above. Same rows as the paid format. */
           var rows = [
-            ['permit_number', 'issue_date', 'type', 'property_address', 'work_description', 'job_valuation', 'contractor_name', 'contractor_phone'],
-            ['SAMPLE-001', '2026-11-30', 'Roofing', 'REDACTED E 51st St, Austin TX 78723', 'Re-roof, tear-off & replace shingles', 'On file', 'On file', 'On permit (redacted in sample)'],
-            ['SAMPLE-002', '2026-11-29', 'Remodel', 'REDACTED Bull Creek Rd, Austin TX 78731', 'Interior remodel + addition', 'On file', 'On file', 'On permit (redacted in sample)'],
-            ['SAMPLE-003', '2026-11-28', 'Roofing', 'REDACTED Springdale Rd, Austin TX 78721', 'Roof repair / re-roof', 'On file', 'On file', 'On permit (redacted in sample)'],
-            ['SAMPLE-004', '2026-11-27', 'Remodel', 'REDACTED S Congress Ave, Austin TX 78704', 'Kitchen & bath remodel', 'On file', 'On file', 'On permit (redacted in sample)'],
-            ['SAMPLE-005', '2026-11-26', 'Remodel', 'REDACTED Duval St, Austin TX 78751', 'Garage conversion / addition', 'On file', 'On file', 'On permit (redacted in sample)']
+            ['permit_number', 'issue_date', 'type', 'property_address', 'work_description', 'gc_name', 'gc_phone'],
+            ['2026-155737 BP', '2026-12-04', 'New home', '7806 Rutgers Ave, Austin TX 78757', 'New 2-story single-family home', 'Paradisa Homes LLC', '512-910-4505'],
+            ['2026-155080 BP', '2026-12-04', 'New home', '4611 S 2nd St, Austin TX 78745', 'New 1-story single-family home', 'Rivendale Homes Texas LLC', '512-900-8797'],
+            ['2026-157376 BP', '2026-12-04', 'Remodel', '6407 Mesa Dr, Austin TX 78731', 'Interior remodel, kitchen, mud room, breakfast room', 'Q Construction Solutions', '844-778-4257'],
+            ['2026-118433 BP', '2026-12-03', 'Remodel', '7201 Fred Morse Dr, Austin TX 78723', 'Garage conversion + interior remodel, 3rd full bath', 'WBuilders LLC', '316-618-6344'],
+            ['2026-155033 BP', '2026-12-01', 'Remodel', '6904 Stahl Cv, Austin TX 78731', 'Interior remodel, kitchen, 2 baths, flooring', 'Kellett Norris Custom Contracting LLC', '512-777-6468']
           ];
           var csv = rows.map(function (r) {
             return r.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(',');
@@ -872,7 +913,7 @@
           a.click();
           a.remove();
           setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-          showToast('Sample CSV downloaded — the paid list has full addresses and phone numbers.');
+          showToast('Sample CSV downloaded — 5 real job sites, full addresses and GC phone numbers.');
         });
 
         /* ---- Request form -> pre-filled email ---- */

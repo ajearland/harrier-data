@@ -1,18 +1,18 @@
 # Harrier Data
 
-> Harrier Data turns City of Austin public building permit records into clean, callable lead lists for roofers and remodelers. Weekly lists with owner name, property address, permit type, work description, and contractor phone. Public records only — no private data, ever.
+> Harrier Data turns City of Austin public building permit records into clean, callable GC job-site lists for subcontractors and job-site vendors. Weekly lists with job site address, project scope, GC name, and GC phone. Public records only — no private data, ever.
 
 ## About
 
 - Harrier Data is a public-data business based in Las Vegas, NV, serving Austin, TX.
-- Product: New Job Leads — Austin Permit Leads. Weekly list of roofing and remodel permits issued in Austin in the last 7 days.
+- Product: New Job Leads — Austin Permit Leads. Weekly list of newly permitted GC job sites in Austin (new homes and remodel/addition) issued in the last 7 days.
 - Source: City of Austin open data, dataset 3syk-w9eu (Issued Construction Permits). Public records only.
-- Latest list (Dec 3, 2026): 524 residential permits issued in the last 7 days, 486 with a contractor phone (92.7%). Filtered test list: 59 roofing + remodel leads, all 59 with a contractor phone, roofing 16 / remodel 43, 16 brand-new since Dec 2.
-- Note: the phone on a permit is the contractor's phone, not the homeowner's. The permit gives owner name and property address.
+- Latest list (Dec 5, 2026): 820 residential permits issued in the last 7 days; 212 Building Permits, 99.1% with a usable phone. Strict GC list: 94 newly permitted job sites — 72 new homes + 22 remodel/addition — 100% with the GC's phone, across 93 addresses and 38 GCs.
+- Note: the phone on a permit is the GC's phone, not the homeowner's. The permit gives owner name and property address.
 
 ## Pricing
 
-- $49/month for a fresh Austin roofing + remodel permit list every Monday morning. Cancel anytime.
+- $49/month for a fresh Austin GC job-site list every Monday morning. Cancel anytime.
 - $490/year — 2 months free, save $98 vs monthly.
 - Digital lists are non-refundable once delivered; corrupted or missing files are re-sent or fixed via support@harrierdata.com.
 
